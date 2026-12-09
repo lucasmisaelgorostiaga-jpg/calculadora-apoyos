@@ -1,5 +1,5 @@
 /* Service worker de la Calculadora de Apoyos: guarda todo en el teléfono para usarla sin internet. */
-const CACHE = 'apoyos-2026-12-09-2-b9232783';
+const CACHE = 'apoyos-2026-12-09-3-71177b03';
 const FILES = [
 "./",
 "fonts/barlow-semi-condensed-latin-500-normal.woff2",

@@ -3248,7 +3248,9 @@ function shareBar(name, f, okMsg){ var bar = $('shareBar'); if (!bar){ bar = doc
   $('bShareX').onclick = function(){ bar.hidden = true; }; }
 function saveLocal(name, data, okMsg){
   var f = null; try { f = new File([data], name, { type: data.type || 'application/octet-stream' }); } catch(e){}
-  if (f && navigator.canShare && navigator.canShare({ files: [f] })){
+  // Solo en iPhone/iPad se usa la hoja de Compartir (allí no hay descargas directas); en PC y Android se descarga el archivo.
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isIOS && f && navigator.canShare && navigator.canShare({ files: [f] })){
     navigator.share({ files: [f], title: name }).then(function(){ toast(okMsg || ('Archivo listo: ' + name)); }, function(e){
       if (e && e.name === 'AbortError') toast('Cancelado.'); else shareBar(name, f, okMsg); });
     return; }
@@ -3915,7 +3917,7 @@ if (draft && draft.st) { restore(draft); } else { render(); }
 </script>
 
 
-<!-- ===== App instalable / sin internet (versión 2026-12-09-1) ===== -->
+<!-- ===== App instalable / sin internet (versión 2026-12-09-3) ===== -->
 <style>
 .pwabar{position:fixed;left:50%;transform:translateX(-50%);top:calc(10px + env(safe-area-inset-top,0px));z-index:80;display:flex;gap:8px;align-items:center;max-width:calc(100vw - 24px);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 14px;box-shadow:0 6px 24px rgba(0,0,0,.18);font-size:13px}
 .pwabar[hidden]{display:none!important}
