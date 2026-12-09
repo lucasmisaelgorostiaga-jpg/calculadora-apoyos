@@ -1,0 +1,542 @@
+{
+"TCMT-01": {
+"t": "Apoyo de alineación con cruceta (Z)",
+"w": 2132,
+"h": 1537
+},
+"TCMT-01D": {
+"t": "Apoyo de desvío menor a 8°",
+"w": 2170,
+"h": 1564
+},
+"TCMT-03": {
+"t": "Apoyo terminal",
+"w": 2132,
+"h": 1537
+},
+"TCMT-05": {
+"t": "Apoyo desvío con dos ménsulas",
+"w": 2132,
+"h": 1537
+},
+"TCMT-05D": {
+"t": "Apoyo de desvío menor a 30°",
+"w": 2161,
+"h": 1557
+},
+"TCMT-06": {
+"t": "Seccionamiento de línea aérea, apoyo de alineación con ménsula",
+"w": 2132,
+"h": 1536
+},
+"TCMT33kV-01": {
+"t": "Apoyo de transición aéreo – subterráneo con ménsulas",
+"w": 2132,
+"h": 1537
+},
+"TCMT33kV-02": {
+"t": "Apoyo de alineación con ménsula",
+"w": 2132,
+"h": 1537
+},
+"TCMT33kV-03": {
+"t": "Apoyo de transición aéreo – subterráneo con crucetas",
+"w": 2132,
+"h": 1537
+},
+"TCMT33kV-05": {
+"t": "Apoyo de desvío hasta 30°",
+"w": 3013,
+"h": 1536
+},
+"TCMT33kV-06": {
+"t": "Apoyo de desvío rural hasta 60°, poste doble",
+"w": 2132,
+"h": 1537
+},
+"TCMT33kV-07": {
+"t": "Apoyo de desvío a 90°, poste doble con crucetas",
+"w": 3013,
+"h": 1536
+},
+"TCMT33kV-08": {
+"t": "Apoyo de retención, poste doble",
+"w": 2132,
+"h": 1537
+},
+"TCMT33kV-09": {
+"t": "Apoyo de alineación con cruceta",
+"w": 2132,
+"h": 1537
+},
+"TCMTC-01": {
+"t": "Apoyo de alineación (compacta)",
+"w": 2266,
+"h": 1587
+},
+"TCMTC-02": {
+"t": "Apoyo de desvío hasta 6° (compacta)",
+"w": 2267,
+"h": 1587
+},
+"TCMTC-03": {
+"t": "Apoyo de desvío hasta 15° (compacta)",
+"w": 2316,
+"h": 1638
+},
+"TCMTC-04": {
+"t": "Apoyo de desvío hasta 60° (compacta)",
+"w": 2267,
+"h": 1587
+},
+"TCMTC-05": {
+"t": "Apoyo de desvío mayor a 60° (compacta)",
+"w": 3473,
+"h": 1638
+},
+"TCMTC-06": {
+"t": "Apoyo terminal (compacta)",
+"w": 2316,
+"h": 1638
+},
+"TCMTC-07": {
+"t": "Apoyo terminal transición simple terna (compacta)",
+"w": 2267,
+"h": 1587
+},
+"E414M.1": {
+"t": "Subestación aérea monoposte – parte civil",
+"w": 975,
+"h": 1537
+},
+"E414M-APR-A": {
+"t": "Subestación aérea monoposte – alineación",
+"w": 2131,
+"h": 1535
+},
+"E414M-APR-R": {
+"t": "Subestación aérea monoposte – retención",
+"w": 2131,
+"h": 1535
+},
+"E414M-APR-T": {
+"t": "Subestación aérea monoposte – terminal",
+"w": 2131,
+"h": 1535
+},
+"E415M.1": {
+"t": "Subestación aérea biposte – parte civil",
+"w": 1002,
+"h": 1592
+},
+"E415M-APR-A": {
+"t": "Subestación aérea biposte – alineación",
+"w": 2131,
+"h": 1535
+},
+"E415M-APR-T": {
+"t": "Subestación aérea biposte – terminal",
+"w": 2131,
+"h": 1535
+},
+"TC-34": {
+"t": "Desvío a 90° de haz preensamblado y piloto con poste de HºAº",
+"w": 975,
+"h": 1536
+},
+"TC-40": {
+"t": "Alineación de uno y dos haces en poste de madera",
+"w": 974,
+"h": 1536
+},
+"TC-41": {
+"t": "Alineación de haz preensamblado y piloto, poste de madera",
+"w": 974,
+"h": 1537
+},
+"TC-42": {
+"t": "Alineación de doble haz preensamblado con piloto, poste de madera",
+"w": 974,
+"h": 1537
+},
+"TC-48": {
+"t": "Terminal de haz preensamblado y piloto con poste de HºAº",
+"w": 974,
+"h": 1537
+},
+"LAP-11": {
+"t": "Apoyo de alineación con poste de hormigón armado",
+"w": 989,
+"h": 1560
+},
+"LAP-11-M": {
+"t": "Apoyo de alineación con poste de madera",
+"w": 974,
+"h": 1536
+},
+"LDP-14": {
+"t": "Desvío de haz preensamblado",
+"w": 974,
+"h": 1536
+},
+"LDP-18": {
+"t": "Apoyo terminal y derivación en ochava",
+"w": 974,
+"h": 1536
+},
+"TC-49": {
+"t": "Apoyo terminal de dos haces y piloto, poste de HºAº",
+"w": 1537,
+"h": 974
+},
+"TCMT-01-A": {
+"t": "Remodelación de apoyo de alineación con perfil PNU 10",
+"w": 1996,
+"h": 1443
+},
+"TCMT-02": {
+"t": "Apoyo de alineación con ménsula para losanga K2,1 Rx1250",
+"w": 1996,
+"h": 1444
+},
+"TCMT-04": {
+"t": "Apoyo terminal con cruce de línea telefónica",
+"w": 1996,
+"h": 1444
+},
+"TCMT-07": {
+"t": "Apoyo de retención, transición aéreo – subterráneo con seccionador",
+"w": 1996,
+"h": 1443
+},
+"TCMT-08": {
+"t": "Apoyo de retención, transición subterráneo – aéreo con seccionador (hoja 1/2)",
+"w": 1367,
+"h": 2073
+},
+"TCMT-08-2": {
+"t": "Apoyo de retención, transición subterráneo – aéreo con seccionador (hoja 2/2, materiales)",
+"w": 921,
+"h": 1444
+},
+"TCMT-09": {
+"t": "Transición subterráneo – aéreo, apoyo terminal con cruceta",
+"w": 1996,
+"h": 1444
+},
+"TCMT-10": {
+"t": "Transición subterráneo – aéreo, apoyo de alineación con cruceta",
+"w": 1996,
+"h": 1444
+},
+"TCMT-11": {
+"t": "Seccionamiento en apoyo de retención con cruceta",
+"w": 1996,
+"h": 1444
+},
+"TCMT-12": {
+"t": "Transición subterráneo – aéreo, apoyo de alineación con ménsula",
+"w": 1997,
+"h": 1444
+},
+"TCMT-13": {
+"t": "Apoyo en desvío, transición subterráneo – aéreo con seccionador",
+"w": 1997,
+"h": 1444
+},
+"TCMT-17": {
+"t": "Apoyo de desvío existente con seccionamiento proyectado (ménsula)",
+"w": 2151,
+"h": 1521
+},
+"TCMT-23": {
+"t": "Bloque de medición trifásico de MT (13,2 kV), intemperie",
+"w": 2141,
+"h": 1512
+},
+"TCMT-22": {
+"t": "Apoyo de medición aéreo terminal",
+"w": 1996,
+"h": 1443
+},
+"E415M.1-DS": {
+"t": "Subestación aérea biposte – parte civil (distribuidor subterráneo)",
+"w": 1075,
+"h": 1521
+},
+"E415M-APR-DS": {
+"t": "Subestación aérea biposte – distribuidor subterráneo",
+"w": 2151,
+"h": 1521
+},
+"E415M-APR-DS-2": {
+"t": "Subestación aérea biposte DS – detalles (hoja 2/3)",
+"w": 2151,
+"h": 1521
+},
+"E415M-APR-DS-3": {
+"t": "Subestación aérea biposte DS – materiales (hoja 3/3)",
+"w": 2151,
+"h": 1521
+},
+"E415M-APR-DS120": {
+"t": "Subestación aérea biposte – distribuidor subterráneo, Cu 120 mm²",
+"w": 2151,
+"h": 1521
+},
+"E415M-APR-DS120-3": {
+"t": "Subestación aérea biposte DS Cu 120 – materiales (hoja 3/3)",
+"w": 2151,
+"h": 1521
+},
+"E415M-APR-AA": {
+"t": "Subestación aérea biposte, postes iguales – alineación (AA)",
+"w": 2151,
+"h": 1521
+},
+"E415M-APR-AA-2": {
+"t": "Subestación aérea biposte AA – materiales (hoja 2/2)",
+"w": 2151,
+"h": 1521
+},
+"E415M-APR-TT": {
+"t": "Subestación aérea biposte, postes iguales – terminal (TT)",
+"w": 2151,
+"h": 1521
+},
+"E415M-APR-TT-2": {
+"t": "Subestación aérea biposte TT – materiales (hoja 2/2)",
+"w": 2151,
+"h": 1521
+},
+"AP-C-010a": {
+"t": "Alumbrado público – gabinete de comando (detalle)",
+"w": 2200,
+"h": 1556
+},
+"AP-T-010b": {
+"t": "Alumbrado público – tablero de comando, 1 circuito",
+"w": 2200,
+"h": 1556
+},
+"AP-T-010c": {
+"t": "Alumbrado público – tablero de comando, 2 circuitos",
+"w": 2200,
+"h": 1556
+},
+"AP-T-010e": {
+"t": "Alumbrado público – tablero de comando, 3 circuitos",
+"w": 2200,
+"h": 1555
+},
+"E414M-APR-A-2": {
+"t": "Subestación aérea monoposte – alineación (hoja 2/2)",
+"w": 2200,
+"h": 1555
+},
+"E414M-APR-R-2": {
+"t": "Subestación aérea monoposte – retención (hoja 2/2)",
+"w": 2200,
+"h": 1555
+},
+"E414M-APR-T-2": {
+"t": "Subestación aérea monoposte – terminal (hoja 2/2)",
+"w": 2200,
+"h": 1555
+},
+"E414M.1-2": {
+"t": "Subestación aérea monoposte – parte civil, notas (hoja 2/2)",
+"w": 1555,
+"h": 2200
+},
+"E415M-APR-A-2": {
+"t": "Subestación aérea biposte – alineación (hoja 2/2)",
+"w": 2200,
+"h": 1555
+},
+"E415M-APR-T-2": {
+"t": "Subestación aérea biposte – terminal (hoja 2/2)",
+"w": 2200,
+"h": 1555
+},
+"E415M.1-2": {
+"t": "Subestación aérea biposte – parte civil, notas (hoja 2/2)",
+"w": 1555,
+"h": 2200
+},
+"TC-01": {
+"t": "Retención en cruce de calle (acometida monofásica)",
+"w": 1555,
+"h": 2200
+},
+"TC-01-T": {
+"t": "Retención en cruce de calle y acometida trifásica",
+"w": 1555,
+"h": 2200
+},
+"TC-06": {
+"t": "Terminal de 1 haz y piloto con derivación a tiro flojo",
+"w": 1555,
+"h": 2200
+},
+"TC-1206": {
+"t": "Mallas de puesta a tierra para subestaciones aéreas",
+"w": 1555,
+"h": 2200
+},
+"TC-1405": {
+"t": "Atadura cruzada y reforzada / de arco para conductor desnudo",
+"w": 1555,
+"h": 2200
+},
+"TC-1405-2": {
+"t": "Atadura sintética preformada para conductor protegido",
+"w": 1555,
+"h": 2200
+},
+"TC-1405-3": {
+"t": "Atadura preformada tipo «Z» para conductor desnudo",
+"w": 1555,
+"h": 2200
+},
+"TC-24": {
+"t": "Simple haz preensamblado con piloto y cruce de calle para acometida",
+"w": 1555,
+"h": 2200
+},
+"TC-25": {
+"t": "Doble haz preensamblado con piloto y cruce de calle para acometida",
+"w": 1555,
+"h": 2200
+},
+"TC-28": {
+"t": "Acometida desde haz por la misma vereda",
+"w": 1555,
+"h": 2200
+},
+"TC-29": {
+"t": "Esquema de línea de BT por una sola vereda",
+"w": 1555,
+"h": 2200
+},
+"TC-30": {
+"t": "Esquema de línea de BT sobre pasaje por una sola vereda",
+"w": 1555,
+"h": 2200
+},
+"TC-47": {
+"t": "Conexión de medidor en BT de subestaciones aéreas 13,2/0,4 kV",
+"w": 1555,
+"h": 2200
+},
+"TCDD-1714": {
+"t": "Acometida con cable concéntrico antifraude (hoja 1/2)",
+"w": 1555,
+"h": 2200
+},
+"TCDD-1714-2": {
+"t": "Acometida con cable concéntrico antifraude (hoja 2/2)",
+"w": 1555,
+"h": 2200
+},
+"TCMT-06-A": {
+"t": "Seccionamiento con seccionador fusible XS, disposición con ménsula",
+"w": 2200,
+"h": 1555
+},
+"TCMT-16": {
+"t": "Transición subterráneo – aéreo en alineación con ménsula proyectada",
+"w": 2200,
+"h": 1555
+},
+"TCMTC-08": {
+"t": "Grampa para puesta a tierra (compacta)",
+"w": 2200,
+"h": 1555
+},
+"TCMTC-09": {
+"t": "Poste terminal doble terna (compacta)",
+"w": 2200,
+"h": 1555
+},
+"TCMTC-10": {
+"t": "Poste terminal – transición simple terna (compacta, hoja 1/2)",
+"w": 2200,
+"h": 1555
+},
+"TCMTC-10-2": {
+"t": "Poste terminal – transición simple terna (compacta, materiales)",
+"w": 1555,
+"h": 2200
+},
+"TCMTP-01": {
+"t": "Apoyo de alineación (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-03": {
+"t": "Apoyo de alineación con cruceta (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-04": {
+"t": "Apoyo de maniobra con seccionador (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-04M": {
+"t": "Apoyo de maniobra con seccionador, ménsula (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-06A": {
+"t": "Apoyo de desvío para ángulos menores a 45° (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-07": {
+"t": "Apoyo terminal y desvío con dos ménsulas (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-07D": {
+"t": "Apoyo de alineación y desvío con dos ménsulas (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-10": {
+"t": "Apoyo de retención con ménsula (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-11": {
+"t": "Apoyo terminal con ménsula (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-12": {
+"t": "Transición subterráneo – aéreo en alineación con ménsula (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-13": {
+"t": "Transición subterráneo – aéreo, terminal con ménsula (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCMTP-14": {
+"t": "Terminal, transición aéreo – subterráneo con seccionador (MT protegida)",
+"w": 2200,
+"h": 1555
+},
+"TCP-1706": {
+"t": "Cruce de líneas preensambladas",
+"w": 1555,
+"h": 2200
+},
+"TCP-1710": {
+"t": "Detalle de atadura en línea preensamblada",
+"w": 1555,
+"h": 2200
+}
+}
