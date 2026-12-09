@@ -1,5 +1,5 @@
 /* Service worker de la Calculadora de Apoyos: guarda todo en el teléfono para usarla sin internet. */
-const CACHE = 'apoyos-2026-12-09-1-fed3f88b';
+const CACHE = 'apoyos-2026-12-09-2-b9232783';
 const FILES = [
 "./",
 "fonts/barlow-semi-condensed-latin-500-normal.woff2",
@@ -160,12 +160,14 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== self.location.origin) return;
   e.respondWith((async () => {
     const c = await caches.open(CACHE);
-    if (req.mode === 'navigate') {
-      const hit = await c.match('./', { ignoreSearch: true }) || await c.match('index.html');
-      if (hit) return hit;
-    }
     const hit = await c.match(req, { ignoreSearch: true, ignoreVary: true });
     if (hit) return hit;
+    // páginas de la app (raíz o index.html) sin conexión: servir la calculadora guardada
+    const scope = new URL(self.registration.scope).pathname;
+    if (req.mode === 'navigate' && (url.pathname === scope || url.pathname === scope + 'index.html')) {
+      const page = await c.match('./', { ignoreSearch: true }) || await c.match('index.html');
+      if (page) return page;
+    }
     try {
       const res = await fetch(req);
       if (res.ok) c.put(req, res.clone());
